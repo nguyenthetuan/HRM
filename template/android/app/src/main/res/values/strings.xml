@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">Boilerplate</string>
+    <string moduleConfig="true" name="CodePushServerUrl">https://api.nextpush.center</string>
 </resources>

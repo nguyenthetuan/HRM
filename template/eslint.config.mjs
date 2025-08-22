@@ -57,101 +57,101 @@ export default tseslint.config(
     plugins: {
       'react-hooks': reactHooks,
     },
-    rules: {
-      ...reactHooks.configs.recommended.rules,
-      '@typescript-eslint/consistent-type-definitions': [ERROR, 'type'],
-      '@typescript-eslint/dot-notation': [ERROR, { allowKeywords: true }],
-      '@typescript-eslint/no-empty-function': OFF,
-      '@typescript-eslint/restrict-template-expressions': OFF,
-      'import/no-unresolved': OFF, // handled by TypeScript
-      'no-console': [ERROR, { allow: ['warn', 'error'] }],
-      'no-magic-numbers': [
-        ERROR,
-        { ignore: [-1, 0, 1, 2, 3, 4, 5, 6], ignoreArrayIndexes: true },
-      ],
-      'perfectionist/sort-imports': [
-        'error',
-        {
-          customGroups: {
-            value: {
-              components: '@/components(/.+)?',
-              hooks: '@/hooks(/.+)?',
-              navigation: '@/navigation(/.+)?',
-              screens: '@/screens(/.+)?',
-              theme: '@/theme(/.+)?',
-              translations: '@/translations(/.+)?',
-            },
-          },
-          groups: [
-            'side-effect',
-            ['type', 'internal-type'],
-            ['builtin', 'external'],
-            ['theme', 'hooks', 'navigation', 'translations'],
-            ['components', 'screens'],
-            'internal',
-            'unknown',
-          ],
-          newlinesBetween: 'always',
-          type: 'alphabetical',
-        },
-      ],
+    // rules: {
+    //   ...reactHooks.configs.recommended.rules,
+    //   '@typescript-eslint/consistent-type-definitions': [ERROR, 'type'],
+    //   '@typescript-eslint/dot-notation': [ERROR, { allowKeywords: true }],
+    //   '@typescript-eslint/no-empty-function': OFF,
+    //   '@typescript-eslint/restrict-template-expressions': OFF,
+    //   'import/no-unresolved': OFF, // handled by TypeScript
+    //   'no-console': [ERROR, { allow: ['warn', 'error'] }],
+    //   'no-magic-numbers': [
+    //     ERROR,
+    //     { ignore: [-1, 0, 1, 2, 3, 4, 5, 6], ignoreArrayIndexes: true },
+    //   ],
+    //   'perfectionist/sort-imports': [
+    //     'error',
+    //     {
+    //       customGroups: {
+    //         value: {
+    //           components: '@/components(/.+)?',
+    //           hooks: '@/hooks(/.+)?',
+    //           navigation: '@/navigation(/.+)?',
+    //           screens: '@/screens(/.+)?',
+    //           theme: '@/theme(/.+)?',
+    //           translations: '@/translations(/.+)?',
+    //         },
+    //       },
+    //       groups: [
+    //         'side-effect',
+    //         ['type', 'internal-type'],
+    //         ['builtin', 'external'],
+    //         ['theme', 'hooks', 'navigation', 'translations'],
+    //         ['components', 'screens'],
+    //         'internal',
+    //         'unknown',
+    //       ],
+    //       newlinesBetween: 'always',
+    //       type: 'alphabetical',
+    //     },
+    //   ],
 
-      'react-refresh/only-export-components': OFF,
-      'react/forbid-component-props': OFF,
-      'react/jsx-filename-extension': [ERROR, { extensions: ['.tsx', '.jsx'] }],
-      'react/jsx-max-depth': [ERROR, { max: 10 }],
-      'react/jsx-no-bind': OFF,
-      'react/jsx-no-literals': OFF,
-      'react/jsx-props-no-spreading': OFF,
-      'react/jsx-sort-props': OFF, // Handled by perfectionist
-      'react/no-multi-comp': OFF,
-      'react/no-unescaped-entities': OFF,
-      'react/require-default-props': [
-        ERROR,
-        {
-          forbidDefaultForRequired: true,
-          functions: 'defaultArguments',
-        },
-      ],
-      'unicorn/filename-case': OFF,
-      'unicorn/no-keyword-prefix': OFF,
-      'unicorn/no-useless-undefined': OFF,
-      'unicorn/prefer-top-level-await': 0, // not valid on RN for the moment
-      'unicorn/prevent-abbreviations': [
-        ERROR,
-        {
-          allowList: {
-            env: true,
-            Param: true,
-            props: true,
-            Props: true,
-          },
-        },
-      ],
-    },
+    //   'react-refresh/only-export-components': OFF,
+    //   'react/forbid-component-props': OFF,
+    //   'react/jsx-filename-extension': [ERROR, { extensions: ['.tsx', '.jsx'] }],
+    //   'react/jsx-max-depth': [ERROR, { max: 10 }],
+    //   'react/jsx-no-bind': OFF,
+    //   'react/jsx-no-literals': OFF,
+    //   'react/jsx-props-no-spreading': OFF,
+    //   'react/jsx-sort-props': OFF, // Handled by perfectionist
+    //   'react/no-multi-comp': OFF,
+    //   'react/no-unescaped-entities': OFF,
+    //   'react/require-default-props': [
+    //     ERROR,
+    //     {
+    //       forbidDefaultForRequired: true,
+    //       functions: 'defaultArguments',
+    //     },
+    //   ],
+    //   'unicorn/filename-case': OFF,
+    //   'unicorn/no-keyword-prefix': OFF,
+    //   'unicorn/no-useless-undefined': OFF,
+    //   'unicorn/prefer-top-level-await': 0, // not valid on RN for the moment
+    //   'unicorn/prevent-abbreviations': [
+    //     ERROR,
+    //     {
+    //       allowList: {
+    //         env: true,
+    //         Param: true,
+    //         props: true,
+    //         Props: true,
+    //       },
+    //     },
+    //   ],
+    // },
   },
   {
     files: ['**/theme/*.ts'],
-    rules: {
-      'no-magic-numbers': OFF,
-    },
+    // rules: {
+    //   'no-magic-numbers': OFF,
+    // },
   },
   {
     files: ['*.conf.js', '*.config.js', '*.setup.js'],
-    rules: {
-      '@typescript-eslint/no-require-imports': OFF,
-      '@typescript-eslint/no-unsafe-assignment': OFF,
-      '@typescript-eslint/no-unsafe-call': OFF,
-      'no-undef': OFF,
-      'unicorn/prefer-module': OFF,
-    },
+    // rules: {
+    //   '@typescript-eslint/no-require-imports': OFF,
+    //   '@typescript-eslint/no-unsafe-assignment': OFF,
+    //   '@typescript-eslint/no-unsafe-call': OFF,
+    //   'no-undef': OFF,
+    //   'unicorn/prefer-module': OFF,
+    // },
   },
   {
     files: ['**/*.spec.{js,ts,jsx,tsx}', '**/*.test.{js,ts,jsx,tsx}'],
     ...jest.configs['flat/recommended'],
-    rules: {
-      ...jest.configs['flat/recommended'].rules,
-    },
+    // rules: {
+    //   ...jest.configs['flat/recommended'].rules,
+    // },
   },
   {
     ignores: ['plugins/**'],

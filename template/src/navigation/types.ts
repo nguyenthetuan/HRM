@@ -6,6 +6,14 @@ export type RootScreenProps<
 > = StackScreenProps<RootStackParamList, S>;
 
 export type RootStackParamList = {
-  [Paths.Example]: undefined;
-  [Paths.Startup]: undefined;
+  [Paths.TimeKeeping]: undefined;
+  [Paths.Home]: undefined;
+  [Paths.Main]: undefined;
+  [Paths.Account]: undefined;
+  [Paths.Employeer]: undefined;
+  [Paths.LeaveList]: undefined;
+  [Paths.EmployeerDetail]: undefined;
+  [Paths.Setting]: undefined;
+  [Paths.MyLeaveList]: undefined;
+  [Paths.CreateHoliday]: undefined;
 };
